@@ -1,0 +1,501 @@
+﻿Order_ID,Order_Date,Customer_ID,Product,Category,City,State,Quantity,Unit_Price,Discount_Percent,Sales,Cost,Profit,Payment_Mode
+ORD00001,2025-04-25,CUST0036,Smartphone,Electronics,Patna,Bihar,3,28000,0,84000.0,36000,48000.0,UPI
+ORD00002,2025-01-17,CUST0008,Running Shoes,Fashion,Delhi,Delhi,5,3500,10,15750.0,6000,9750.0,UPI
+ORD00003,2025-01-14,CUST0144,Keyboard,Accessories,Bengaluru,Karnataka,5,1800,15,7650.0,2500,5150.0,Credit Card
+ORD00004,2025-10-29,CUST0072,Running Shoes,Fashion,Jaipur,Rajasthan,2,3500,10,6300.0,2400,3900.0,UPI
+ORD00005,2025-03-21,CUST0056,Headphones,Electronics,Jaipur,Rajasthan,3,2500,5,7125.0,2100,5025.0,Debit Card
+ORD00006,2025-07-03,CUST0089,Smartphone,Electronics,Delhi,Delhi,4,28000,0,112000.0,48000,64000.0,Net Banking
+ORD00007,2025-03-05,CUST0097,Mouse,Accessories,Patna,Bihar,4,900,15,3060.0,1000,2060.0,UPI
+ORD00008,2025-10-23,CUST0050,Running Shoes,Fashion,Kolkata,West Bengal,5,3500,5,16625.0,6000,10625.0,UPI
+ORD00009,2025-04-30,CUST0026,Laptop,Electronics,Bengaluru,Karnataka,3,65000,0,195000.0,126000,69000.0,Cash on Delivery
+ORD00010,2025-07-09,CUST0091,Mouse,Accessories,Ahmedabad,Gujarat,3,900,0,2700.0,750,1950.0,Credit Card
+ORD00011,2025-10-01,CUST0063,Mouse,Accessories,Delhi,Delhi,5,900,0,4500.0,1250,3250.0,Credit Card
+ORD00012,2025-04-23,CUST0084,Backpack,Fashion,Jaipur,Rajasthan,3,1800,15,4590.0,1500,3090.0,UPI
+ORD00013,2025-05-18,CUST0017,Keyboard,Accessories,Patna,Bihar,3,1800,10,4860.0,1500,3360.0,Credit Card
+ORD00014,2025-07-22,CUST0118,Water Bottle,Home & Kitchen,Lucknow,Uttar Pradesh,2,600,10,1080.0,300,780.0,Credit Card
+ORD00015,2025-10-03,CUST0068,Mouse,Accessories,Mumbai,Maharashtra,2,900,15,1530.0,500,1030.0,Net Banking
+ORD00016,2025-04-23,CUST0036,Study Table,Furniture,Chennai,Tamil Nadu,4,6500,5,24700.0,11200,13500.0,Net Banking
+ORD00017,2025-03-20,CUST0041,Backpack,Fashion,Delhi,Delhi,1,1800,0,1800.0,500,1300.0,Cash on Delivery
+ORD00018,2025-11-02,CUST0120,Water Bottle,Home & Kitchen,Delhi,Delhi,4,600,10,2160.0,600,1560.0,Net Banking
+ORD00019,2025-12-16,CUST0138,Mouse,Accessories,Hyderabad,Telangana,1,900,0,900.0,250,650.0,Debit Card
+ORD00020,2025-03-22,CUST0117,Office Chair,Furniture,Delhi,Delhi,3,7500,10,20250.0,10500,9750.0,UPI
+ORD00021,2025-02-24,CUST0077,Mouse,Accessories,Hyderabad,Telangana,2,900,15,1530.0,500,1030.0,Net Banking
+ORD00022,2025-03-24,CUST0139,Water Bottle,Home & Kitchen,Bengaluru,Karnataka,2,600,5,1140.0,300,840.0,Net Banking
+ORD00023,2025-01-10,CUST0029,Laptop,Electronics,Chennai,Tamil Nadu,3,65000,10,175500.0,126000,49500.0,Debit Card
+ORD00024,2025-10-18,CUST0021,Mouse,Accessories,Bengaluru,Karnataka,1,900,0,900.0,250,650.0,UPI
+ORD00025,2025-03-07,CUST0122,Backpack,Fashion,Delhi,Delhi,5,1800,0,9000.0,2500,6500.0,Net Banking
+ORD00026,2025-08-05,CUST0055,Headphones,Electronics,Kolkata,West Bengal,5,2500,15,10625.0,3500,7125.0,Net Banking
+ORD00027,2025-08-13,CUST0133,Keyboard,Accessories,Kolkata,West Bengal,4,1800,5,6840.0,2000,4840.0,Cash on Delivery
+ORD00028,2025-06-23,CUST0006,Smartphone,Electronics,Bengaluru,Karnataka,2,28000,0,56000.0,24000,32000.0,Net Banking
+ORD00029,2025-01-04,CUST0019,Running Shoes,Fashion,Bengaluru,Karnataka,5,3500,0,17500.0,6000,11500.0,UPI
+ORD00030,2025-02-06,CUST0132,Keyboard,Accessories,Delhi,Delhi,1,1800,5,1710.0,500,1210.0,Credit Card
+ORD00031,2025-03-09,CUST0147,Mouse,Accessories,Ahmedabad,Gujarat,2,900,15,1530.0,500,1030.0,Net Banking
+ORD00032,2025-04-08,CUST0025,Backpack,Fashion,Bengaluru,Karnataka,4,1800,10,6480.0,2000,4480.0,UPI
+ORD00033,2025-08-28,CUST0014,Study Table,Furniture,Lucknow,Uttar Pradesh,4,6500,10,23400.0,11200,12200.0,UPI
+ORD00034,2025-05-08,CUST0050,Laptop,Electronics,Jaipur,Rajasthan,3,65000,0,195000.0,126000,69000.0,Credit Card
+ORD00035,2025-04-04,CUST0072,Running Shoes,Fashion,Ahmedabad,Gujarat,2,3500,10,6300.0,2400,3900.0,Cash on Delivery
+ORD00036,2025-02-20,CUST0013,Keyboard,Accessories,Delhi,Delhi,4,1800,15,6120.0,2000,4120.0,Net Banking
+ORD00037,2025-07-28,CUST0125,Laptop,Electronics,Delhi,Delhi,2,65000,0,130000.0,84000,46000.0,Cash on Delivery
+ORD00038,2025-07-14,CUST0001,Keyboard,Accessories,Jaipur,Rajasthan,1,1800,0,1800.0,500,1300.0,Cash on Delivery
+ORD00039,2025-12-23,CUST0143,Mouse,Accessories,Ahmedabad,Gujarat,3,900,10,2430.0,750,1680.0,Cash on Delivery
+ORD00040,2025-01-30,CUST0149,Headphones,Electronics,Bengaluru,Karnataka,3,2500,0,7500.0,2100,5400.0,Net Banking
+ORD00041,2025-10-27,CUST0123,Laptop,Electronics,Lucknow,Uttar Pradesh,1,65000,0,65000.0,42000,23000.0,Net Banking
+ORD00042,2025-02-11,CUST0048,Running Shoes,Fashion,Mumbai,Maharashtra,1,3500,15,2975.0,1200,1775.0,UPI
+ORD00043,2025-03-03,CUST0146,Water Bottle,Home & Kitchen,Delhi,Delhi,2,600,10,1080.0,300,780.0,Credit Card
+ORD00044,2025-02-11,CUST0108,Water Bottle,Home & Kitchen,Chennai,Tamil Nadu,1,600,15,510.0,150,360.0,Net Banking
+ORD00045,2025-04-15,CUST0081,Water Bottle,Home & Kitchen,Hyderabad,Telangana,3,600,5,1710.0,450,1260.0,Credit Card
+ORD00046,2025-08-23,CUST0081,Mouse,Accessories,Jaipur,Rajasthan,2,900,5,1710.0,500,1210.0,UPI
+ORD00047,2025-02-21,CUST0019,Laptop,Electronics,Ahmedabad,Gujarat,5,65000,15,276250.0,210000,66250.0,Net Banking
+ORD00048,2025-06-28,CUST0018,Keyboard,Accessories,Hyderabad,Telangana,3,1800,0,5400.0,1500,3900.0,Credit Card
+ORD00049,2025-10-06,CUST0078,Office Chair,Furniture,Kolkata,West Bengal,2,7500,10,13500.0,7000,6500.0,Net Banking
+ORD00050,2025-12-06,CUST0027,Running Shoes,Fashion,Patna,Bihar,5,3500,5,16625.0,6000,10625.0,Credit Card
+ORD00051,2025-03-21,CUST0070,Mouse,Accessories,Delhi,Delhi,1,900,15,765.0,250,515.0,Debit Card
+ORD00052,2025-12-18,CUST0068,Water Bottle,Home & Kitchen,Bengaluru,Karnataka,3,600,0,1800.0,450,1350.0,Net Banking
+ORD00053,2025-11-21,CUST0109,Backpack,Fashion,Kolkata,West Bengal,1,1800,0,1800.0,500,1300.0,Debit Card
+ORD00054,2025-11-23,CUST0068,Laptop,Electronics,Patna,Bihar,3,65000,0,195000.0,126000,69000.0,Credit Card
+ORD00055,2025-01-05,CUST0029,Backpack,Fashion,Hyderabad,Telangana,4,1800,15,6120.0,2000,4120.0,UPI
+ORD00056,2025-10-26,CUST0142,Headphones,Electronics,Hyderabad,Telangana,1,2500,5,2375.0,700,1675.0,Credit Card
+ORD00057,2025-07-06,CUST0011,Study Table,Furniture,Mumbai,Maharashtra,1,6500,5,6175.0,2800,3375.0,Debit Card
+ORD00058,2025-10-14,CUST0105,Keyboard,Accessories,Bengaluru,Karnataka,1,1800,5,1710.0,500,1210.0,Net Banking
+ORD00059,2025-07-31,CUST0007,Headphones,Electronics,Bengaluru,Karnataka,2,2500,0,5000.0,1400,3600.0,Credit Card
+ORD00060,2025-03-23,CUST0028,Office Chair,Furniture,Jaipur,Rajasthan,2,7500,5,14250.0,7000,7250.0,Cash on Delivery
+ORD00061,2025-08-24,CUST0090,Laptop,Electronics,Ahmedabad,Gujarat,2,65000,0,130000.0,84000,46000.0,Debit Card
+ORD00062,2025-07-24,CUST0085,Keyboard,Accessories,Bengaluru,Karnataka,1,1800,0,1800.0,500,1300.0,Debit Card
+ORD00063,2025-07-24,CUST0138,Smartphone,Electronics,Kolkata,West Bengal,3,28000,15,71400.0,36000,35400.0,Debit Card
+ORD00064,2025-10-25,CUST0068,Laptop,Electronics,Delhi,Delhi,3,65000,0,195000.0,126000,69000.0,UPI
+ORD00065,2025-06-10,CUST0112,Smartphone,Electronics,Chennai,Tamil Nadu,4,28000,5,106400.0,48000,58400.0,Net Banking
+ORD00066,2025-04-08,CUST0066,Running Shoes,Fashion,Delhi,Delhi,4,3500,15,11900.0,4800,7100.0,UPI
+ORD00067,2025-12-18,CUST0051,Study Table,Furniture,Patna,Bihar,5,6500,15,27625.0,14000,13625.0,Debit Card
+ORD00068,2025-06-10,CUST0032,Study Table,Furniture,Delhi,Delhi,3,6500,15,16575.0,8400,8175.0,Debit Card
+ORD00069,2025-07-26,CUST0076,Running Shoes,Fashion,Kolkata,West Bengal,4,3500,5,13300.0,4800,8500.0,Net Banking
+ORD00070,2025-12-13,CUST0045,Headphones,Electronics,Bengaluru,Karnataka,4,2500,10,9000.0,2800,6200.0,Net Banking
+ORD00071,2025-01-01,CUST0078,Water Bottle,Home & Kitchen,Kolkata,West Bengal,4,600,15,2040.0,600,1440.0,Debit Card
+ORD00072,2025-12-02,CUST0083,Keyboard,Accessories,Jaipur,Rajasthan,5,1800,15,7650.0,2500,5150.0,Cash on Delivery
+ORD00073,2025-08-31,CUST0044,Backpack,Fashion,Ahmedabad,Gujarat,2,1800,15,3060.0,1000,2060.0,UPI
+ORD00074,2025-02-17,CUST0061,Mouse,Accessories,Hyderabad,Telangana,5,900,5,4275.0,1250,3025.0,Debit Card
+ORD00075,2025-01-24,CUST0063,Keyboard,Accessories,Bengaluru,Karnataka,2,1800,0,3600.0,1000,2600.0,Cash on Delivery
+ORD00076,2025-11-19,CUST0148,Water Bottle,Home & Kitchen,Delhi,Delhi,4,600,10,2160.0,600,1560.0,Credit Card
+ORD00077,2025-03-17,CUST0002,Study Table,Furniture,Ahmedabad,Gujarat,4,6500,0,26000.0,11200,14800.0,UPI
+ORD00078,2025-08-26,CUST0013,Study Table,Furniture,Bengaluru,Karnataka,2,6500,15,11050.0,5600,5450.0,Net Banking
+ORD00079,2025-08-26,CUST0136,Keyboard,Accessories,Delhi,Delhi,4,1800,0,7200.0,2000,5200.0,Net Banking
+ORD00080,2025-09-16,CUST0110,Water Bottle,Home & Kitchen,Lucknow,Uttar Pradesh,4,600,15,2040.0,600,1440.0,Net Banking
+ORD00081,2025-05-13,CUST0064,Backpack,Fashion,Mumbai,Maharashtra,4,1800,10,6480.0,2000,4480.0,Debit Card
+ORD00082,2025-08-14,CUST0020,Running Shoes,Fashion,Ahmedabad,Gujarat,2,3500,5,6650.0,2400,4250.0,Debit Card
+ORD00083,2025-10-04,CUST0021,Keyboard,Accessories,Kolkata,West Bengal,3,1800,5,5130.0,1500,3630.0,Credit Card
+ORD00084,2025-12-28,CUST0055,Headphones,Electronics,Bengaluru,Karnataka,4,2500,0,10000.0,2800,7200.0,UPI
+ORD00085,2025-08-27,CUST0107,Study Table,Furniture,Jaipur,Rajasthan,3,6500,15,16575.0,8400,8175.0,UPI
+ORD00086,2025-12-23,CUST0006,Keyboard,Accessories,Jaipur,Rajasthan,4,1800,15,6120.0,2000,4120.0,Net Banking
+ORD00087,2025-06-02,CUST0100,Study Table,Furniture,Ahmedabad,Gujarat,1,6500,5,6175.0,2800,3375.0,Cash on Delivery
+ORD00088,2025-09-07,CUST0057,Running Shoes,Fashion,Hyderabad,Telangana,5,3500,0,17500.0,6000,11500.0,Debit Card
+ORD00089,2025-06-22,CUST0104,Study Table,Furniture,Ahmedabad,Gujarat,1,6500,10,5850.0,2800,3050.0,Credit Card
+ORD00090,2025-01-14,CUST0101,Backpack,Fashion,Mumbai,Maharashtra,5,1800,15,7650.0,2500,5150.0,Net Banking
+ORD00091,2025-03-11,CUST0119,Water Bottle,Home & Kitchen,Patna,Bihar,1,600,10,540.0,150,390.0,Credit Card
+ORD00092,2025-04-19,CUST0117,Laptop,Electronics,Kolkata,West Bengal,4,65000,5,247000.0,168000,79000.0,Debit Card
+ORD00093,2025-05-10,CUST0021,Office Chair,Furniture,Jaipur,Rajasthan,3,7500,10,20250.0,10500,9750.0,Cash on Delivery
+ORD00094,2025-04-25,CUST0018,Laptop,Electronics,Hyderabad,Telangana,1,65000,5,61750.0,42000,19750.0,UPI
+ORD00095,2025-11-15,CUST0040,Laptop,Electronics,Bengaluru,Karnataka,2,65000,0,130000.0,84000,46000.0,Credit Card
+ORD00096,2025-04-22,CUST0120,Headphones,Electronics,Ahmedabad,Gujarat,1,2500,15,2125.0,700,1425.0,Debit Card
+ORD00097,2025-02-28,CUST0042,Office Chair,Furniture,Mumbai,Maharashtra,5,7500,15,31875.0,17500,14375.0,Debit Card
+ORD00098,2025-10-22,CUST0097,Smartphone,Electronics,Chennai,Tamil Nadu,1,28000,5,26600.0,12000,14600.0,Cash on Delivery
+ORD00099,2025-02-22,CUST0078,Keyboard,Accessories,Delhi,Delhi,5,1800,0,9000.0,2500,6500.0,Net Banking
+ORD00100,2025-09-30,CUST0110,Smartphone,Electronics,Chennai,Tamil Nadu,1,28000,5,26600.0,12000,14600.0,Debit Card
+ORD00101,2025-08-04,CUST0126,Smartphone,Electronics,Hyderabad,Telangana,3,28000,0,84000.0,36000,48000.0,UPI
+ORD00102,2025-08-11,CUST0046,Study Table,Furniture,Lucknow,Uttar Pradesh,4,6500,0,26000.0,11200,14800.0,Net Banking
+ORD00103,2025-08-27,CUST0112,Mouse,Accessories,Chennai,Tamil Nadu,5,900,10,4050.0,1250,2800.0,Net Banking
+ORD00104,2025-05-23,CUST0116,Mouse,Accessories,Lucknow,Uttar Pradesh,2,900,0,1800.0,500,1300.0,Credit Card
+ORD00105,2025-06-22,CUST0008,Backpack,Fashion,Chennai,Tamil Nadu,5,1800,10,8100.0,2500,5600.0,Cash on Delivery
+ORD00106,2025-07-01,CUST0067,Office Chair,Furniture,Mumbai,Maharashtra,4,7500,0,30000.0,14000,16000.0,Debit Card
+ORD00107,2025-01-06,CUST0133,Mouse,Accessories,Chennai,Tamil Nadu,3,900,15,2295.0,750,1545.0,Credit Card
+ORD00108,2025-10-12,CUST0062,Smartphone,Electronics,Bengaluru,Karnataka,4,28000,10,100800.0,48000,52800.0,Cash on Delivery
+ORD00109,2025-05-31,CUST0057,Backpack,Fashion,Ahmedabad,Gujarat,1,1800,0,1800.0,500,1300.0,Cash on Delivery
+ORD00110,2025-08-31,CUST0142,Keyboard,Accessories,Kolkata,West Bengal,5,1800,5,8550.0,2500,6050.0,Net Banking
+ORD00111,2025-06-30,CUST0117,Office Chair,Furniture,Jaipur,Rajasthan,5,7500,5,35625.0,17500,18125.0,Debit Card
+ORD00112,2025-04-09,CUST0081,Mouse,Accessories,Kolkata,West Bengal,2,900,0,1800.0,500,1300.0,UPI
+ORD00113,2025-09-05,CUST0071,Running Shoes,Fashion,Mumbai,Maharashtra,2,3500,0,7000.0,2400,4600.0,Net Banking
+ORD00114,2025-04-10,CUST0076,Running Shoes,Fashion,Chennai,Tamil Nadu,3,3500,0,10500.0,3600,6900.0,Credit Card
+ORD00115,2025-12-29,CUST0137,Office Chair,Furniture,Mumbai,Maharashtra,3,7500,0,22500.0,10500,12000.0,Credit Card
+ORD00116,2025-05-30,CUST0033,Mouse,Accessories,Patna,Bihar,1,900,15,765.0,250,515.0,Cash on Delivery
+ORD00117,2025-08-29,CUST0123,Smartphone,Electronics,Patna,Bihar,5,28000,5,133000.0,60000,73000.0,Cash on Delivery
+ORD00118,2025-09-02,CUST0030,Office Chair,Furniture,Mumbai,Maharashtra,1,7500,5,7125.0,3500,3625.0,UPI
+ORD00119,2025-11-19,CUST0014,Study Table,Furniture,Ahmedabad,Gujarat,1,6500,15,5525.0,2800,2725.0,Credit Card
+ORD00120,2025-05-08,CUST0031,Headphones,Electronics,Chennai,Tamil Nadu,3,2500,0,7500.0,2100,5400.0,Net Banking
+ORD00121,2025-04-26,CUST0134,Study Table,Furniture,Chennai,Tamil Nadu,5,6500,15,27625.0,14000,13625.0,Cash on Delivery
+ORD00122,2025-08-08,CUST0079,Backpack,Fashion,Ahmedabad,Gujarat,3,1800,15,4590.0,1500,3090.0,Net Banking
+ORD00123,2025-04-17,CUST0055,Water Bottle,Home & Kitchen,Patna,Bihar,5,600,0,3000.0,750,2250.0,Debit Card
+ORD00124,2025-10-10,CUST0020,Smartphone,Electronics,Mumbai,Maharashtra,2,28000,0,56000.0,24000,32000.0,Credit Card
+ORD00125,2025-08-29,CUST0075,Laptop,Electronics,Jaipur,Rajasthan,4,65000,15,221000.0,168000,53000.0,UPI
+ORD00126,2025-02-06,CUST0060,Keyboard,Accessories,Kolkata,West Bengal,3,1800,10,4860.0,1500,3360.0,Debit Card
+ORD00127,2025-10-06,CUST0058,Water Bottle,Home & Kitchen,Bengaluru,Karnataka,4,600,0,2400.0,600,1800.0,Credit Card
+ORD00128,2025-03-26,CUST0079,Mouse,Accessories,Mumbai,Maharashtra,1,900,0,900.0,250,650.0,Net Banking
+ORD00129,2025-08-28,CUST0078,Water Bottle,Home & Kitchen,Kolkata,West Bengal,4,600,0,2400.0,600,1800.0,Cash on Delivery
+ORD00130,2025-08-13,CUST0021,Mouse,Accessories,Hyderabad,Telangana,5,900,10,4050.0,1250,2800.0,Net Banking
+ORD00131,2025-05-09,CUST0007,Laptop,Electronics,Jaipur,Rajasthan,3,65000,15,165750.0,126000,39750.0,UPI
+ORD00132,2025-12-11,CUST0069,Keyboard,Accessories,Chennai,Tamil Nadu,5,1800,0,9000.0,2500,6500.0,Net Banking
+ORD00133,2025-11-30,CUST0114,Laptop,Electronics,Mumbai,Maharashtra,4,65000,15,221000.0,168000,53000.0,Debit Card
+ORD00134,2025-02-16,CUST0121,Headphones,Electronics,Chennai,Tamil Nadu,4,2500,10,9000.0,2800,6200.0,Debit Card
+ORD00135,2025-03-24,CUST0085,Study Table,Furniture,Lucknow,Uttar Pradesh,3,6500,0,19500.0,8400,11100.0,Cash on Delivery
+ORD00136,2025-01-19,CUST0117,Backpack,Fashion,Kolkata,West Bengal,4,1800,15,6120.0,2000,4120.0,UPI
+ORD00137,2025-07-26,CUST0132,Office Chair,Furniture,Kolkata,West Bengal,3,7500,0,22500.0,10500,12000.0,UPI
+ORD00138,2025-04-07,CUST0133,Running Shoes,Fashion,Ahmedabad,Gujarat,4,3500,0,14000.0,4800,9200.0,Debit Card
+ORD00139,2025-04-15,CUST0069,Water Bottle,Home & Kitchen,Ahmedabad,Gujarat,4,600,0,2400.0,600,1800.0,Net Banking
+ORD00140,2025-03-04,CUST0008,Headphones,Electronics,Kolkata,West Bengal,4,2500,10,9000.0,2800,6200.0,Net Banking
+ORD00141,2025-01-08,CUST0142,Keyboard,Accessories,Mumbai,Maharashtra,3,1800,15,4590.0,1500,3090.0,Cash on Delivery
+ORD00142,2025-03-02,CUST0040,Smartphone,Electronics,Bengaluru,Karnataka,1,28000,10,25200.0,12000,13200.0,Cash on Delivery
+ORD00143,2025-09-05,CUST0121,Mouse,Accessories,Hyderabad,Telangana,3,900,10,2430.0,750,1680.0,Credit Card
+ORD00144,2025-04-08,CUST0131,Backpack,Fashion,Hyderabad,Telangana,2,1800,10,3240.0,1000,2240.0,Credit Card
+ORD00145,2025-09-17,CUST0069,Smartphone,Electronics,Kolkata,West Bengal,4,28000,5,106400.0,48000,58400.0,UPI
+ORD00146,2025-12-04,CUST0126,Mouse,Accessories,Kolkata,West Bengal,5,900,15,3825.0,1250,2575.0,Credit Card
+ORD00147,2025-06-20,CUST0142,Backpack,Fashion,Hyderabad,Telangana,4,1800,5,6840.0,2000,4840.0,Net Banking
+ORD00148,2025-12-24,CUST0062,Study Table,Furniture,Ahmedabad,Gujarat,3,6500,0,19500.0,8400,11100.0,Net Banking
+ORD00149,2025-06-12,CUST0122,Study Table,Furniture,Bengaluru,Karnataka,4,6500,0,26000.0,11200,14800.0,Cash on Delivery
+ORD00150,2025-03-06,CUST0129,Study Table,Furniture,Mumbai,Maharashtra,4,6500,0,26000.0,11200,14800.0,Net Banking
+ORD00151,2025-09-27,CUST0117,Office Chair,Furniture,Delhi,Delhi,4,7500,0,30000.0,14000,16000.0,UPI
+ORD00152,2025-08-29,CUST0068,Headphones,Electronics,Jaipur,Rajasthan,2,2500,0,5000.0,1400,3600.0,Debit Card
+ORD00153,2025-12-12,CUST0137,Water Bottle,Home & Kitchen,Jaipur,Rajasthan,1,600,5,570.0,150,420.0,Cash on Delivery
+ORD00154,2025-11-13,CUST0018,Office Chair,Furniture,Ahmedabad,Gujarat,5,7500,0,37500.0,17500,20000.0,Credit Card
+ORD00155,2025-02-20,CUST0026,Mouse,Accessories,Bengaluru,Karnataka,1,900,10,810.0,250,560.0,Cash on Delivery
+ORD00156,2025-06-16,CUST0015,Headphones,Electronics,Kolkata,West Bengal,1,2500,0,2500.0,700,1800.0,Debit Card
+ORD00157,2025-05-06,CUST0136,Office Chair,Furniture,Lucknow,Uttar Pradesh,4,7500,0,30000.0,14000,16000.0,Cash on Delivery
+ORD00158,2025-02-10,CUST0098,Water Bottle,Home & Kitchen,Mumbai,Maharashtra,2,600,0,1200.0,300,900.0,Net Banking
+ORD00159,2025-04-29,CUST0119,Keyboard,Accessories,Ahmedabad,Gujarat,5,1800,0,9000.0,2500,6500.0,Debit Card
+ORD00160,2025-05-28,CUST0140,Backpack,Fashion,Kolkata,West Bengal,1,1800,10,1620.0,500,1120.0,Credit Card
+ORD00161,2025-06-03,CUST0109,Smartphone,Electronics,Ahmedabad,Gujarat,3,28000,15,71400.0,36000,35400.0,Debit Card
+ORD00162,2025-09-05,CUST0028,Backpack,Fashion,Kolkata,West Bengal,2,1800,10,3240.0,1000,2240.0,Credit Card
+ORD00163,2025-06-01,CUST0076,Study Table,Furniture,Chennai,Tamil Nadu,3,6500,15,16575.0,8400,8175.0,UPI
+ORD00164,2025-12-18,CUST0013,Study Table,Furniture,Kolkata,West Bengal,1,6500,15,5525.0,2800,2725.0,Net Banking
+ORD00165,2025-06-30,CUST0057,Backpack,Fashion,Kolkata,West Bengal,2,1800,15,3060.0,1000,2060.0,Credit Card
+ORD00166,2025-11-18,CUST0011,Water Bottle,Home & Kitchen,Kolkata,West Bengal,2,600,0,1200.0,300,900.0,Debit Card
+ORD00167,2025-03-09,CUST0024,Backpack,Fashion,Patna,Bihar,5,1800,5,8550.0,2500,6050.0,Debit Card
+ORD00168,2025-03-09,CUST0139,Office Chair,Furniture,Jaipur,Rajasthan,2,7500,0,15000.0,7000,8000.0,Debit Card
+ORD00169,2025-05-12,CUST0124,Running Shoes,Fashion,Hyderabad,Telangana,3,3500,0,10500.0,3600,6900.0,Debit Card
+ORD00170,2025-03-14,CUST0058,Office Chair,Furniture,Delhi,Delhi,4,7500,0,30000.0,14000,16000.0,Cash on Delivery
+ORD00171,2025-01-08,CUST0068,Running Shoes,Fashion,Lucknow,Uttar Pradesh,1,3500,10,3150.0,1200,1950.0,Net Banking
+ORD00172,2025-10-27,CUST0098,Smartphone,Electronics,Ahmedabad,Gujarat,3,28000,5,79800.0,36000,43800.0,Debit Card
+ORD00173,2025-11-14,CUST0144,Smartphone,Electronics,Bengaluru,Karnataka,4,28000,0,112000.0,48000,64000.0,Debit Card
+ORD00174,2025-12-25,CUST0078,Water Bottle,Home & Kitchen,Bengaluru,Karnataka,1,600,10,540.0,150,390.0,Cash on Delivery
+ORD00175,2025-06-05,CUST0127,Smartphone,Electronics,Mumbai,Maharashtra,1,28000,0,28000.0,12000,16000.0,UPI
+ORD00176,2025-07-18,CUST0117,Smartphone,Electronics,Bengaluru,Karnataka,5,28000,0,140000.0,60000,80000.0,Debit Card
+ORD00177,2025-08-01,CUST0026,Running Shoes,Fashion,Jaipur,Rajasthan,5,3500,0,17500.0,6000,11500.0,Cash on Delivery
+ORD00178,2025-12-20,CUST0095,Water Bottle,Home & Kitchen,Jaipur,Rajasthan,3,600,0,1800.0,450,1350.0,Credit Card
+ORD00179,2025-02-20,CUST0095,Backpack,Fashion,Ahmedabad,Gujarat,2,1800,5,3420.0,1000,2420.0,Net Banking
+ORD00180,2025-04-08,CUST0032,Office Chair,Furniture,Patna,Bihar,4,7500,5,28500.0,14000,14500.0,Cash on Delivery
+ORD00181,2025-01-26,CUST0086,Smartphone,Electronics,Bengaluru,Karnataka,5,28000,0,140000.0,60000,80000.0,Credit Card
+ORD00182,2025-10-11,CUST0054,Headphones,Electronics,Chennai,Tamil Nadu,2,2500,0,5000.0,1400,3600.0,Net Banking
+ORD00183,2025-11-02,CUST0001,Keyboard,Accessories,Bengaluru,Karnataka,3,1800,0,5400.0,1500,3900.0,Debit Card
+ORD00184,2025-03-31,CUST0029,Headphones,Electronics,Mumbai,Maharashtra,5,2500,5,11875.0,3500,8375.0,UPI
+ORD00185,2025-10-29,CUST0083,Headphones,Electronics,Patna,Bihar,3,2500,0,7500.0,2100,5400.0,UPI
+ORD00186,2025-08-04,CUST0135,Headphones,Electronics,Kolkata,West Bengal,1,2500,0,2500.0,700,1800.0,UPI
+ORD00187,2025-09-20,CUST0028,Smartphone,Electronics,Ahmedabad,Gujarat,4,28000,5,106400.0,48000,58400.0,Cash on Delivery
+ORD00188,2025-12-04,CUST0134,Running Shoes,Fashion,Bengaluru,Karnataka,5,3500,0,17500.0,6000,11500.0,Debit Card
+ORD00189,2025-07-25,CUST0110,Backpack,Fashion,Patna,Bihar,1,1800,10,1620.0,500,1120.0,UPI
+ORD00190,2025-06-14,CUST0038,Backpack,Fashion,Ahmedabad,Gujarat,1,1800,0,1800.0,500,1300.0,UPI
+ORD00191,2025-10-08,CUST0084,Headphones,Electronics,Kolkata,West Bengal,5,2500,15,10625.0,3500,7125.0,Cash on Delivery
+ORD00192,2025-09-16,CUST0111,Water Bottle,Home & Kitchen,Hyderabad,Telangana,3,600,10,1620.0,450,1170.0,UPI
+ORD00193,2025-08-20,CUST0059,Smartphone,Electronics,Hyderabad,Telangana,2,28000,10,50400.0,24000,26400.0,Cash on Delivery
+ORD00194,2025-02-18,CUST0081,Office Chair,Furniture,Ahmedabad,Gujarat,4,7500,10,27000.0,14000,13000.0,Cash on Delivery
+ORD00195,2025-12-18,CUST0122,Office Chair,Furniture,Kolkata,West Bengal,3,7500,0,22500.0,10500,12000.0,UPI
+ORD00196,2025-02-19,CUST0096,Smartphone,Electronics,Delhi,Delhi,1,28000,10,25200.0,12000,13200.0,Credit Card
+ORD00197,2025-10-15,CUST0085,Running Shoes,Fashion,Patna,Bihar,5,3500,15,14875.0,6000,8875.0,UPI
+ORD00198,2025-05-28,CUST0080,Study Table,Furniture,Lucknow,Uttar Pradesh,4,6500,0,26000.0,11200,14800.0,Debit Card
+ORD00199,2025-03-21,CUST0124,Smartphone,Electronics,Chennai,Tamil Nadu,5,28000,0,140000.0,60000,80000.0,Credit Card
+ORD00200,2025-02-28,CUST0072,Smartphone,Electronics,Lucknow,Uttar Pradesh,5,28000,5,133000.0,60000,73000.0,Net Banking
+ORD00201,2025-11-11,CUST0143,Keyboard,Accessories,Jaipur,Rajasthan,5,1800,15,7650.0,2500,5150.0,UPI
+ORD00202,2025-05-20,CUST0080,Water Bottle,Home & Kitchen,Kolkata,West Bengal,1,600,0,600.0,150,450.0,Debit Card
+ORD00203,2025-10-17,CUST0103,Office Chair,Furniture,Patna,Bihar,2,7500,0,15000.0,7000,8000.0,UPI
+ORD00204,2025-04-21,CUST0097,Headphones,Electronics,Patna,Bihar,1,2500,15,2125.0,700,1425.0,Cash on Delivery
+ORD00205,2025-06-09,CUST0084,Backpack,Fashion,Lucknow,Uttar Pradesh,2,1800,5,3420.0,1000,2420.0,Net Banking
+ORD00206,2025-03-22,CUST0013,Water Bottle,Home & Kitchen,Delhi,Delhi,1,600,0,600.0,150,450.0,UPI
+ORD00207,2025-11-07,CUST0114,Mouse,Accessories,Ahmedabad,Gujarat,4,900,10,3240.0,1000,2240.0,Cash on Delivery
+ORD00208,2025-06-26,CUST0111,Mouse,Accessories,Bengaluru,Karnataka,5,900,0,4500.0,1250,3250.0,UPI
+ORD00209,2025-12-08,CUST0079,Mouse,Accessories,Chennai,Tamil Nadu,4,900,15,3060.0,1000,2060.0,UPI
+ORD00210,2025-01-04,CUST0053,Keyboard,Accessories,Jaipur,Rajasthan,5,1800,0,9000.0,2500,6500.0,Debit Card
+ORD00211,2025-06-17,CUST0031,Keyboard,Accessories,Mumbai,Maharashtra,3,1800,5,5130.0,1500,3630.0,UPI
+ORD00212,2025-07-14,CUST0137,Backpack,Fashion,Jaipur,Rajasthan,2,1800,0,3600.0,1000,2600.0,Credit Card
+ORD00213,2025-07-23,CUST0011,Running Shoes,Fashion,Hyderabad,Telangana,3,3500,0,10500.0,3600,6900.0,Cash on Delivery
+ORD00214,2025-10-22,CUST0110,Laptop,Electronics,Ahmedabad,Gujarat,1,65000,5,61750.0,42000,19750.0,Net Banking
+ORD00215,2025-07-27,CUST0006,Study Table,Furniture,Jaipur,Rajasthan,3,6500,0,19500.0,8400,11100.0,Debit Card
+ORD00216,2025-02-15,CUST0112,Headphones,Electronics,Chennai,Tamil Nadu,4,2500,5,9500.0,2800,6700.0,UPI
+ORD00217,2025-09-26,CUST0021,Keyboard,Accessories,Jaipur,Rajasthan,5,1800,10,8100.0,2500,5600.0,Cash on Delivery
+ORD00218,2025-03-28,CUST0020,Mouse,Accessories,Lucknow,Uttar Pradesh,2,900,5,1710.0,500,1210.0,Net Banking
+ORD00219,2025-06-28,CUST0090,Smartphone,Electronics,Hyderabad,Telangana,5,28000,0,140000.0,60000,80000.0,Credit Card
+ORD00220,2025-04-12,CUST0045,Keyboard,Accessories,Delhi,Delhi,2,1800,5,3420.0,1000,2420.0,Net Banking
+ORD00221,2025-08-26,CUST0145,Headphones,Electronics,Delhi,Delhi,2,2500,10,4500.0,1400,3100.0,Net Banking
+ORD00222,2025-11-18,CUST0081,Backpack,Fashion,Chennai,Tamil Nadu,5,1800,5,8550.0,2500,6050.0,Credit Card
+ORD00223,2025-11-20,CUST0078,Backpack,Fashion,Delhi,Delhi,4,1800,10,6480.0,2000,4480.0,Debit Card
+ORD00224,2025-02-07,CUST0080,Water Bottle,Home & Kitchen,Patna,Bihar,3,600,15,1530.0,450,1080.0,Cash on Delivery
+ORD00225,2025-05-27,CUST0020,Backpack,Fashion,Patna,Bihar,1,1800,5,1710.0,500,1210.0,UPI
+ORD00226,2025-08-25,CUST0149,Water Bottle,Home & Kitchen,Chennai,Tamil Nadu,5,600,10,2700.0,750,1950.0,Net Banking
+ORD00227,2025-06-14,CUST0122,Laptop,Electronics,Ahmedabad,Gujarat,5,65000,0,325000.0,210000,115000.0,Net Banking
+ORD00228,2025-06-25,CUST0022,Headphones,Electronics,Patna,Bihar,4,2500,0,10000.0,2800,7200.0,Net Banking
+ORD00229,2025-08-13,CUST0135,Headphones,Electronics,Patna,Bihar,2,2500,10,4500.0,1400,3100.0,Net Banking
+ORD00230,2025-05-25,CUST0100,Water Bottle,Home & Kitchen,Mumbai,Maharashtra,3,600,5,1710.0,450,1260.0,Cash on Delivery
+ORD00231,2025-02-03,CUST0085,Office Chair,Furniture,Chennai,Tamil Nadu,1,7500,5,7125.0,3500,3625.0,UPI
+ORD00232,2025-12-03,CUST0039,Running Shoes,Fashion,Jaipur,Rajasthan,3,3500,5,9975.0,3600,6375.0,Debit Card
+ORD00233,2025-06-08,CUST0101,Smartphone,Electronics,Chennai,Tamil Nadu,2,28000,5,53200.0,24000,29200.0,Credit Card
+ORD00234,2025-07-12,CUST0085,Water Bottle,Home & Kitchen,Delhi,Delhi,3,600,15,1530.0,450,1080.0,Credit Card
+ORD00235,2025-07-05,CUST0005,Running Shoes,Fashion,Delhi,Delhi,4,3500,15,11900.0,4800,7100.0,Debit Card
+ORD00236,2025-09-06,CUST0050,Mouse,Accessories,Mumbai,Maharashtra,2,900,5,1710.0,500,1210.0,Credit Card
+ORD00237,2025-02-21,CUST0130,Headphones,Electronics,Mumbai,Maharashtra,1,2500,5,2375.0,700,1675.0,Net Banking
+ORD00238,2025-03-09,CUST0097,Running Shoes,Fashion,Patna,Bihar,3,3500,15,8925.0,3600,5325.0,Credit Card
+ORD00239,2025-08-13,CUST0012,Headphones,Electronics,Mumbai,Maharashtra,5,2500,0,12500.0,3500,9000.0,Cash on Delivery
+ORD00240,2025-05-26,CUST0115,Office Chair,Furniture,Bengaluru,Karnataka,4,7500,15,25500.0,14000,11500.0,Credit Card
+ORD00241,2025-04-10,CUST0095,Running Shoes,Fashion,Bengaluru,Karnataka,3,3500,10,9450.0,3600,5850.0,Net Banking
+ORD00242,2025-09-15,CUST0136,Backpack,Fashion,Ahmedabad,Gujarat,3,1800,10,4860.0,1500,3360.0,Cash on Delivery
+ORD00243,2025-05-09,CUST0014,Headphones,Electronics,Bengaluru,Karnataka,5,2500,0,12500.0,3500,9000.0,Cash on Delivery
+ORD00244,2025-03-05,CUST0073,Office Chair,Furniture,Hyderabad,Telangana,1,7500,15,6375.0,3500,2875.0,UPI
+ORD00245,2025-03-17,CUST0112,Headphones,Electronics,Kolkata,West Bengal,4,2500,15,8500.0,2800,5700.0,UPI
+ORD00246,2025-08-01,CUST0014,Keyboard,Accessories,Ahmedabad,Gujarat,3,1800,0,5400.0,1500,3900.0,Cash on Delivery
+ORD00247,2025-02-11,CUST0096,Running Shoes,Fashion,Lucknow,Uttar Pradesh,2,3500,10,6300.0,2400,3900.0,Credit Card
+ORD00248,2025-03-16,CUST0036,Laptop,Electronics,Lucknow,Uttar Pradesh,1,65000,5,61750.0,42000,19750.0,UPI
+ORD00249,2025-08-18,CUST0002,Mouse,Accessories,Ahmedabad,Gujarat,2,900,10,1620.0,500,1120.0,UPI
+ORD00250,2025-10-08,CUST0136,Laptop,Electronics,Kolkata,West Bengal,2,65000,0,130000.0,84000,46000.0,Cash on Delivery
+ORD00251,2025-03-04,CUST0013,Smartphone,Electronics,Kolkata,West Bengal,2,28000,5,53200.0,24000,29200.0,Credit Card
+ORD00252,2025-02-26,CUST0128,Study Table,Furniture,Chennai,Tamil Nadu,4,6500,0,26000.0,11200,14800.0,Net Banking
+ORD00253,2025-05-04,CUST0037,Running Shoes,Fashion,Patna,Bihar,5,3500,15,14875.0,6000,8875.0,Debit Card
+ORD00254,2025-05-04,CUST0147,Study Table,Furniture,Patna,Bihar,5,6500,5,30875.0,14000,16875.0,Cash on Delivery
+ORD00255,2025-02-04,CUST0135,Headphones,Electronics,Delhi,Delhi,5,2500,5,11875.0,3500,8375.0,Net Banking
+ORD00256,2025-07-19,CUST0121,Running Shoes,Fashion,Hyderabad,Telangana,5,3500,0,17500.0,6000,11500.0,UPI
+ORD00257,2025-07-02,CUST0018,Study Table,Furniture,Lucknow,Uttar Pradesh,3,6500,0,19500.0,8400,11100.0,Debit Card
+ORD00258,2025-03-10,CUST0012,Keyboard,Accessories,Delhi,Delhi,5,1800,5,8550.0,2500,6050.0,Debit Card
+ORD00259,2025-12-23,CUST0123,Running Shoes,Fashion,Lucknow,Uttar Pradesh,2,3500,10,6300.0,2400,3900.0,Credit Card
+ORD00260,2025-05-31,CUST0052,Headphones,Electronics,Delhi,Delhi,4,2500,0,10000.0,2800,7200.0,UPI
+ORD00261,2025-09-21,CUST0102,Keyboard,Accessories,Patna,Bihar,3,1800,5,5130.0,1500,3630.0,Net Banking
+ORD00262,2025-05-27,CUST0092,Backpack,Fashion,Kolkata,West Bengal,1,1800,0,1800.0,500,1300.0,UPI
+ORD00263,2025-08-12,CUST0103,Office Chair,Furniture,Kolkata,West Bengal,1,7500,5,7125.0,3500,3625.0,Cash on Delivery
+ORD00264,2025-12-21,CUST0128,Study Table,Furniture,Lucknow,Uttar Pradesh,2,6500,10,11700.0,5600,6100.0,Debit Card
+ORD00265,2025-02-10,CUST0111,Running Shoes,Fashion,Kolkata,West Bengal,1,3500,10,3150.0,1200,1950.0,Net Banking
+ORD00266,2025-02-22,CUST0021,Headphones,Electronics,Hyderabad,Telangana,3,2500,5,7125.0,2100,5025.0,Debit Card
+ORD00267,2025-08-07,CUST0043,Mouse,Accessories,Kolkata,West Bengal,4,900,15,3060.0,1000,2060.0,Cash on Delivery
+ORD00268,2025-11-11,CUST0112,Office Chair,Furniture,Ahmedabad,Gujarat,1,7500,5,7125.0,3500,3625.0,Debit Card
+ORD00269,2025-09-20,CUST0041,Laptop,Electronics,Delhi,Delhi,4,65000,5,247000.0,168000,79000.0,UPI
+ORD00270,2025-03-06,CUST0018,Headphones,Electronics,Chennai,Tamil Nadu,4,2500,0,10000.0,2800,7200.0,Credit Card
+ORD00271,2025-01-17,CUST0040,Office Chair,Furniture,Lucknow,Uttar Pradesh,4,7500,15,25500.0,14000,11500.0,Cash on Delivery
+ORD00272,2025-10-21,CUST0036,Office Chair,Furniture,Lucknow,Uttar Pradesh,4,7500,0,30000.0,14000,16000.0,Net Banking
+ORD00273,2025-05-08,CUST0030,Office Chair,Furniture,Jaipur,Rajasthan,3,7500,5,21375.0,10500,10875.0,UPI
+ORD00274,2025-10-15,CUST0031,Headphones,Electronics,Ahmedabad,Gujarat,5,2500,10,11250.0,3500,7750.0,Debit Card
+ORD00275,2025-05-27,CUST0126,Mouse,Accessories,Ahmedabad,Gujarat,2,900,15,1530.0,500,1030.0,Credit Card
+ORD00276,2025-03-30,CUST0114,Smartphone,Electronics,Mumbai,Maharashtra,1,28000,10,25200.0,12000,13200.0,UPI
+ORD00277,2025-10-05,CUST0075,Office Chair,Furniture,Lucknow,Uttar Pradesh,1,7500,15,6375.0,3500,2875.0,Debit Card
+ORD00278,2025-04-25,CUST0032,Headphones,Electronics,Mumbai,Maharashtra,3,2500,15,6375.0,2100,4275.0,Credit Card
+ORD00279,2025-07-04,CUST0142,Headphones,Electronics,Bengaluru,Karnataka,4,2500,0,10000.0,2800,7200.0,Net Banking
+ORD00280,2025-11-10,CUST0023,Office Chair,Furniture,Ahmedabad,Gujarat,5,7500,0,37500.0,17500,20000.0,UPI
+ORD00281,2025-07-30,CUST0105,Mouse,Accessories,Jaipur,Rajasthan,4,900,15,3060.0,1000,2060.0,Net Banking
+ORD00282,2025-08-19,CUST0120,Smartphone,Electronics,Mumbai,Maharashtra,3,28000,0,84000.0,36000,48000.0,Net Banking
+ORD00283,2025-04-04,CUST0034,Office Chair,Furniture,Mumbai,Maharashtra,5,7500,15,31875.0,17500,14375.0,Cash on Delivery
+ORD00284,2025-03-20,CUST0078,Running Shoes,Fashion,Patna,Bihar,1,3500,15,2975.0,1200,1775.0,Credit Card
+ORD00285,2025-09-23,CUST0073,Headphones,Electronics,Lucknow,Uttar Pradesh,2,2500,5,4750.0,1400,3350.0,UPI
+ORD00286,2025-03-06,CUST0078,Mouse,Accessories,Bengaluru,Karnataka,5,900,5,4275.0,1250,3025.0,Net Banking
+ORD00287,2025-10-31,CUST0149,Running Shoes,Fashion,Delhi,Delhi,5,3500,0,17500.0,6000,11500.0,Credit Card
+ORD00288,2025-10-16,CUST0011,Headphones,Electronics,Chennai,Tamil Nadu,5,2500,5,11875.0,3500,8375.0,UPI
+ORD00289,2025-11-30,CUST0054,Smartphone,Electronics,Patna,Bihar,5,28000,5,133000.0,60000,73000.0,Net Banking
+ORD00290,2025-11-18,CUST0140,Study Table,Furniture,Chennai,Tamil Nadu,1,6500,10,5850.0,2800,3050.0,Debit Card
+ORD00291,2025-06-02,CUST0117,Mouse,Accessories,Ahmedabad,Gujarat,2,900,10,1620.0,500,1120.0,UPI
+ORD00292,2025-09-05,CUST0119,Laptop,Electronics,Mumbai,Maharashtra,4,65000,10,234000.0,168000,66000.0,Credit Card
+ORD00293,2025-06-13,CUST0089,Office Chair,Furniture,Chennai,Tamil Nadu,2,7500,5,14250.0,7000,7250.0,Cash on Delivery
+ORD00294,2025-02-24,CUST0082,Headphones,Electronics,Lucknow,Uttar Pradesh,5,2500,15,10625.0,3500,7125.0,Credit Card
+ORD00295,2025-05-07,CUST0037,Backpack,Fashion,Delhi,Delhi,3,1800,10,4860.0,1500,3360.0,UPI
+ORD00296,2025-08-03,CUST0064,Laptop,Electronics,Kolkata,West Bengal,4,65000,15,221000.0,168000,53000.0,Credit Card
+ORD00297,2025-03-23,CUST0128,Office Chair,Furniture,Chennai,Tamil Nadu,3,7500,0,22500.0,10500,12000.0,Net Banking
+ORD00298,2025-01-12,CUST0024,Backpack,Fashion,Ahmedabad,Gujarat,3,1800,10,4860.0,1500,3360.0,Cash on Delivery
+ORD00299,2025-10-26,CUST0091,Running Shoes,Fashion,Ahmedabad,Gujarat,2,3500,0,7000.0,2400,4600.0,UPI
+ORD00300,2025-12-01,CUST0121,Laptop,Electronics,Kolkata,West Bengal,4,65000,15,221000.0,168000,53000.0,Debit Card
+ORD00301,2025-03-10,CUST0068,Running Shoes,Fashion,Patna,Bihar,1,3500,10,3150.0,1200,1950.0,Debit Card
+ORD00302,2025-01-27,CUST0146,Study Table,Furniture,Lucknow,Uttar Pradesh,1,6500,10,5850.0,2800,3050.0,Net Banking
+ORD00303,2025-02-07,CUST0099,Keyboard,Accessories,Lucknow,Uttar Pradesh,5,1800,5,8550.0,2500,6050.0,Net Banking
+ORD00304,2025-12-15,CUST0031,Backpack,Fashion,Hyderabad,Telangana,3,1800,15,4590.0,1500,3090.0,Credit Card
+ORD00305,2025-10-13,CUST0094,Smartphone,Electronics,Jaipur,Rajasthan,3,28000,5,79800.0,36000,43800.0,Credit Card
+ORD00306,2025-09-14,CUST0011,Keyboard,Accessories,Chennai,Tamil Nadu,5,1800,10,8100.0,2500,5600.0,UPI
+ORD00307,2025-09-23,CUST0117,Laptop,Electronics,Mumbai,Maharashtra,3,65000,10,175500.0,126000,49500.0,Credit Card
+ORD00308,2025-11-10,CUST0082,Water Bottle,Home & Kitchen,Hyderabad,Telangana,2,600,5,1140.0,300,840.0,Credit Card
+ORD00309,2025-06-22,CUST0130,Study Table,Furniture,Chennai,Tamil Nadu,3,6500,15,16575.0,8400,8175.0,Net Banking
+ORD00310,2025-09-01,CUST0005,Running Shoes,Fashion,Ahmedabad,Gujarat,5,3500,5,16625.0,6000,10625.0,Debit Card
+ORD00311,2025-06-07,CUST0007,Office Chair,Furniture,Delhi,Delhi,4,7500,15,25500.0,14000,11500.0,Net Banking
+ORD00312,2025-04-27,CUST0014,Backpack,Fashion,Kolkata,West Bengal,5,1800,15,7650.0,2500,5150.0,Net Banking
+ORD00313,2025-07-14,CUST0038,Backpack,Fashion,Mumbai,Maharashtra,5,1800,15,7650.0,2500,5150.0,Credit Card
+ORD00314,2025-01-10,CUST0113,Laptop,Electronics,Chennai,Tamil Nadu,1,65000,0,65000.0,42000,23000.0,Debit Card
+ORD00315,2025-07-30,CUST0129,Study Table,Furniture,Mumbai,Maharashtra,4,6500,0,26000.0,11200,14800.0,Net Banking
+ORD00316,2025-04-17,CUST0144,Backpack,Fashion,Patna,Bihar,2,1800,15,3060.0,1000,2060.0,Debit Card
+ORD00317,2025-03-30,CUST0118,Backpack,Fashion,Hyderabad,Telangana,4,1800,5,6840.0,2000,4840.0,Net Banking
+ORD00318,2025-11-09,CUST0124,Office Chair,Furniture,Hyderabad,Telangana,3,7500,5,21375.0,10500,10875.0,Credit Card
+ORD00319,2025-04-26,CUST0077,Keyboard,Accessories,Kolkata,West Bengal,5,1800,5,8550.0,2500,6050.0,Debit Card
+ORD00320,2025-06-28,CUST0144,Keyboard,Accessories,Ahmedabad,Gujarat,3,1800,10,4860.0,1500,3360.0,Debit Card
+ORD00321,2025-07-14,CUST0102,Mouse,Accessories,Delhi,Delhi,5,900,15,3825.0,1250,2575.0,Debit Card
+ORD00322,2025-02-10,CUST0089,Headphones,Electronics,Kolkata,West Bengal,1,2500,5,2375.0,700,1675.0,Cash on Delivery
+ORD00323,2025-10-03,CUST0070,Mouse,Accessories,Ahmedabad,Gujarat,2,900,0,1800.0,500,1300.0,Net Banking
+ORD00324,2025-10-28,CUST0062,Mouse,Accessories,Mumbai,Maharashtra,1,900,15,765.0,250,515.0,Credit Card
+ORD00325,2025-01-27,CUST0026,Laptop,Electronics,Hyderabad,Telangana,2,65000,0,130000.0,84000,46000.0,Cash on Delivery
+ORD00326,2025-01-03,CUST0141,Office Chair,Furniture,Ahmedabad,Gujarat,1,7500,0,7500.0,3500,4000.0,Credit Card
+ORD00327,2025-05-28,CUST0083,Study Table,Furniture,Ahmedabad,Gujarat,4,6500,0,26000.0,11200,14800.0,Debit Card
+ORD00328,2025-10-01,CUST0010,Laptop,Electronics,Delhi,Delhi,5,65000,0,325000.0,210000,115000.0,Credit Card
+ORD00329,2025-09-11,CUST0048,Study Table,Furniture,Mumbai,Maharashtra,1,6500,10,5850.0,2800,3050.0,Debit Card
+ORD00330,2025-11-05,CUST0028,Laptop,Electronics,Patna,Bihar,3,65000,15,165750.0,126000,39750.0,Debit Card
+ORD00331,2025-09-10,CUST0035,Mouse,Accessories,Ahmedabad,Gujarat,5,900,15,3825.0,1250,2575.0,Net Banking
+ORD00332,2025-06-19,CUST0042,Backpack,Fashion,Kolkata,West Bengal,2,1800,0,3600.0,1000,2600.0,Cash on Delivery
+ORD00333,2025-06-01,CUST0146,Mouse,Accessories,Mumbai,Maharashtra,1,900,5,855.0,250,605.0,Credit Card
+ORD00334,2025-09-21,CUST0084,Headphones,Electronics,Chennai,Tamil Nadu,4,2500,10,9000.0,2800,6200.0,UPI
+ORD00335,2025-09-02,CUST0083,Study Table,Furniture,Delhi,Delhi,2,6500,0,13000.0,5600,7400.0,Credit Card
+ORD00336,2025-08-17,CUST0069,Laptop,Electronics,Kolkata,West Bengal,4,65000,0,260000.0,168000,92000.0,Debit Card
+ORD00337,2025-05-14,CUST0093,Mouse,Accessories,Chennai,Tamil Nadu,5,900,0,4500.0,1250,3250.0,Credit Card
+ORD00338,2025-03-23,CUST0104,Laptop,Electronics,Delhi,Delhi,4,65000,5,247000.0,168000,79000.0,Net Banking
+ORD00339,2025-11-11,CUST0057,Mouse,Accessories,Delhi,Delhi,3,900,5,2565.0,750,1815.0,Credit Card
+ORD00340,2025-11-07,CUST0096,Headphones,Electronics,Ahmedabad,Gujarat,2,2500,10,4500.0,1400,3100.0,Cash on Delivery
+ORD00341,2025-05-07,CUST0021,Running Shoes,Fashion,Ahmedabad,Gujarat,5,3500,0,17500.0,6000,11500.0,Net Banking
+ORD00342,2025-10-16,CUST0029,Backpack,Fashion,Hyderabad,Telangana,3,1800,0,5400.0,1500,3900.0,UPI
+ORD00343,2025-10-02,CUST0039,Running Shoes,Fashion,Hyderabad,Telangana,2,3500,15,5950.0,2400,3550.0,Credit Card
+ORD00344,2025-12-15,CUST0053,Office Chair,Furniture,Hyderabad,Telangana,4,7500,0,30000.0,14000,16000.0,Net Banking
+ORD00345,2025-01-29,CUST0117,Backpack,Fashion,Delhi,Delhi,5,1800,10,8100.0,2500,5600.0,Credit Card
+ORD00346,2025-01-30,CUST0144,Running Shoes,Fashion,Jaipur,Rajasthan,4,3500,15,11900.0,4800,7100.0,Cash on Delivery
+ORD00347,2025-01-02,CUST0056,Mouse,Accessories,Patna,Bihar,4,900,5,3420.0,1000,2420.0,Net Banking
+ORD00348,2025-12-25,CUST0017,Smartphone,Electronics,Patna,Bihar,4,28000,5,106400.0,48000,58400.0,Net Banking
+ORD00349,2025-05-27,CUST0105,Laptop,Electronics,Delhi,Delhi,4,65000,0,260000.0,168000,92000.0,Credit Card
+ORD00350,2025-08-18,CUST0097,Headphones,Electronics,Jaipur,Rajasthan,3,2500,10,6750.0,2100,4650.0,Cash on Delivery
+ORD00351,2025-03-02,CUST0046,Smartphone,Electronics,Hyderabad,Telangana,2,28000,5,53200.0,24000,29200.0,Net Banking
+ORD00352,2025-01-02,CUST0006,Study Table,Furniture,Hyderabad,Telangana,2,6500,0,13000.0,5600,7400.0,Debit Card
+ORD00353,2025-07-14,CUST0059,Backpack,Fashion,Hyderabad,Telangana,4,1800,15,6120.0,2000,4120.0,Credit Card
+ORD00354,2025-04-07,CUST0029,Backpack,Fashion,Lucknow,Uttar Pradesh,2,1800,5,3420.0,1000,2420.0,UPI
+ORD00355,2025-04-16,CUST0018,Study Table,Furniture,Chennai,Tamil Nadu,1,6500,0,6500.0,2800,3700.0,UPI
+ORD00356,2025-12-11,CUST0013,Water Bottle,Home & Kitchen,Patna,Bihar,4,600,15,2040.0,600,1440.0,Credit Card
+ORD00357,2025-10-04,CUST0056,Laptop,Electronics,Jaipur,Rajasthan,4,65000,0,260000.0,168000,92000.0,UPI
+ORD00358,2025-10-22,CUST0082,Headphones,Electronics,Hyderabad,Telangana,3,2500,0,7500.0,2100,5400.0,Net Banking
+ORD00359,2025-03-15,CUST0134,Water Bottle,Home & Kitchen,Lucknow,Uttar Pradesh,2,600,5,1140.0,300,840.0,Credit Card
+ORD00360,2025-10-13,CUST0045,Study Table,Furniture,Kolkata,West Bengal,3,6500,0,19500.0,8400,11100.0,Cash on Delivery
+ORD00361,2025-11-26,CUST0098,Running Shoes,Fashion,Ahmedabad,Gujarat,1,3500,5,3325.0,1200,2125.0,Net Banking
+ORD00362,2025-06-03,CUST0097,Office Chair,Furniture,Jaipur,Rajasthan,4,7500,0,30000.0,14000,16000.0,Credit Card
+ORD00363,2025-06-03,CUST0037,Running Shoes,Fashion,Ahmedabad,Gujarat,2,3500,0,7000.0,2400,4600.0,Cash on Delivery
+ORD00364,2025-10-13,CUST0136,Laptop,Electronics,Hyderabad,Telangana,4,65000,10,234000.0,168000,66000.0,Credit Card
+ORD00365,2025-06-19,CUST0021,Study Table,Furniture,Bengaluru,Karnataka,3,6500,0,19500.0,8400,11100.0,Cash on Delivery
+ORD00366,2025-01-27,CUST0069,Office Chair,Furniture,Delhi,Delhi,5,7500,0,37500.0,17500,20000.0,Cash on Delivery
+ORD00367,2025-04-07,CUST0144,Water Bottle,Home & Kitchen,Chennai,Tamil Nadu,1,600,0,600.0,150,450.0,Credit Card
+ORD00368,2025-01-08,CUST0055,Backpack,Fashion,Bengaluru,Karnataka,3,1800,5,5130.0,1500,3630.0,Credit Card
+ORD00369,2025-12-27,CUST0053,Smartphone,Electronics,Ahmedabad,Gujarat,2,28000,15,47600.0,24000,23600.0,Cash on Delivery
+ORD00370,2025-07-14,CUST0120,Keyboard,Accessories,Hyderabad,Telangana,3,1800,5,5130.0,1500,3630.0,Net Banking
+ORD00371,2025-09-20,CUST0128,Office Chair,Furniture,Kolkata,West Bengal,3,7500,5,21375.0,10500,10875.0,Cash on Delivery
+ORD00372,2025-07-09,CUST0081,Smartphone,Electronics,Ahmedabad,Gujarat,3,28000,0,84000.0,36000,48000.0,Cash on Delivery
+ORD00373,2025-01-09,CUST0067,Laptop,Electronics,Chennai,Tamil Nadu,2,65000,0,130000.0,84000,46000.0,Net Banking
+ORD00374,2025-03-20,CUST0051,Water Bottle,Home & Kitchen,Chennai,Tamil Nadu,4,600,5,2280.0,600,1680.0,Debit Card
+ORD00375,2025-09-13,CUST0141,Keyboard,Accessories,Jaipur,Rajasthan,5,1800,0,9000.0,2500,6500.0,Debit Card
+ORD00376,2025-03-28,CUST0091,Mouse,Accessories,Ahmedabad,Gujarat,4,900,10,3240.0,1000,2240.0,Credit Card
+ORD00377,2025-10-05,CUST0016,Headphones,Electronics,Hyderabad,Telangana,4,2500,0,10000.0,2800,7200.0,Net Banking
+ORD00378,2025-07-31,CUST0036,Laptop,Electronics,Delhi,Delhi,1,65000,0,65000.0,42000,23000.0,Credit Card
+ORD00379,2025-09-16,CUST0117,Smartphone,Electronics,Mumbai,Maharashtra,1,28000,0,28000.0,12000,16000.0,Debit Card
+ORD00380,2025-12-04,CUST0125,Laptop,Electronics,Chennai,Tamil Nadu,5,65000,10,292500.0,210000,82500.0,UPI
+ORD00381,2025-01-07,CUST0005,Laptop,Electronics,Hyderabad,Telangana,5,65000,10,292500.0,210000,82500.0,Net Banking
+ORD00382,2025-09-15,CUST0111,Mouse,Accessories,Hyderabad,Telangana,3,900,0,2700.0,750,1950.0,Credit Card
+ORD00383,2025-05-04,CUST0050,Smartphone,Electronics,Delhi,Delhi,5,28000,0,140000.0,60000,80000.0,Net Banking
+ORD00384,2025-07-23,CUST0021,Running Shoes,Fashion,Kolkata,West Bengal,3,3500,5,9975.0,3600,6375.0,Debit Card
+ORD00385,2025-12-23,CUST0058,Study Table,Furniture,Ahmedabad,Gujarat,5,6500,0,32500.0,14000,18500.0,Debit Card
+ORD00386,2025-07-14,CUST0097,Smartphone,Electronics,Patna,Bihar,1,28000,10,25200.0,12000,13200.0,Net Banking
+ORD00387,2025-02-12,CUST0128,Backpack,Fashion,Patna,Bihar,1,1800,0,1800.0,500,1300.0,Cash on Delivery
+ORD00388,2025-01-22,CUST0059,Office Chair,Furniture,Chennai,Tamil Nadu,1,7500,15,6375.0,3500,2875.0,Credit Card
+ORD00389,2025-02-08,CUST0072,Water Bottle,Home & Kitchen,Ahmedabad,Gujarat,3,600,0,1800.0,450,1350.0,Net Banking
+ORD00390,2025-01-09,CUST0054,Water Bottle,Home & Kitchen,Patna,Bihar,2,600,5,1140.0,300,840.0,Net Banking
+ORD00391,2025-03-25,CUST0145,Headphones,Electronics,Jaipur,Rajasthan,1,2500,5,2375.0,700,1675.0,Credit Card
+ORD00392,2025-07-16,CUST0036,Water Bottle,Home & Kitchen,Jaipur,Rajasthan,5,600,5,2850.0,750,2100.0,UPI
+ORD00393,2025-08-12,CUST0060,Running Shoes,Fashion,Lucknow,Uttar Pradesh,1,3500,0,3500.0,1200,2300.0,UPI
+ORD00394,2025-07-23,CUST0084,Office Chair,Furniture,Chennai,Tamil Nadu,5,7500,15,31875.0,17500,14375.0,UPI
+ORD00395,2025-07-02,CUST0142,Mouse,Accessories,Ahmedabad,Gujarat,4,900,0,3600.0,1000,2600.0,Cash on Delivery
+ORD00396,2025-02-13,CUST0076,Study Table,Furniture,Mumbai,Maharashtra,5,6500,10,29250.0,14000,15250.0,Credit Card
+ORD00397,2025-07-14,CUST0040,Smartphone,Electronics,Delhi,Delhi,3,28000,0,84000.0,36000,48000.0,Cash on Delivery
+ORD00398,2025-01-03,CUST0079,Office Chair,Furniture,Lucknow,Uttar Pradesh,1,7500,0,7500.0,3500,4000.0,Cash on Delivery
+ORD00399,2025-02-14,CUST0048,Office Chair,Furniture,Kolkata,West Bengal,1,7500,0,7500.0,3500,4000.0,Cash on Delivery
+ORD00400,2025-07-28,CUST0027,Backpack,Fashion,Hyderabad,Telangana,5,1800,15,7650.0,2500,5150.0,UPI
+ORD00401,2025-11-02,CUST0084,Smartphone,Electronics,Lucknow,Uttar Pradesh,5,28000,0,140000.0,60000,80000.0,Cash on Delivery
+ORD00402,2025-02-13,CUST0144,Laptop,Electronics,Kolkata,West Bengal,4,65000,10,234000.0,168000,66000.0,Credit Card
+ORD00403,2025-03-28,CUST0036,Water Bottle,Home & Kitchen,Hyderabad,Telangana,2,600,10,1080.0,300,780.0,Debit Card
+ORD00404,2025-02-02,CUST0043,Mouse,Accessories,Kolkata,West Bengal,4,900,0,3600.0,1000,2600.0,Cash on Delivery
+ORD00405,2025-02-09,CUST0093,Mouse,Accessories,Jaipur,Rajasthan,3,900,10,2430.0,750,1680.0,Debit Card
+ORD00406,2025-04-11,CUST0118,Keyboard,Accessories,Ahmedabad,Gujarat,5,1800,15,7650.0,2500,5150.0,UPI
+ORD00407,2025-06-20,CUST0098,Headphones,Electronics,Kolkata,West Bengal,1,2500,10,2250.0,700,1550.0,Debit Card
+ORD00408,2025-03-11,CUST0077,Backpack,Fashion,Lucknow,Uttar Pradesh,4,1800,15,6120.0,2000,4120.0,Debit Card
+ORD00409,2025-04-01,CUST0102,Water Bottle,Home & Kitchen,Bengaluru,Karnataka,4,600,5,2280.0,600,1680.0,Debit Card
+ORD00410,2025-06-16,CUST0097,Mouse,Accessories,Ahmedabad,Gujarat,5,900,0,4500.0,1250,3250.0,Debit Card
+ORD00411,2025-04-13,CUST0140,Study Table,Furniture,Lucknow,Uttar Pradesh,1,6500,15,5525.0,2800,2725.0,Credit Card
+ORD00412,2025-08-13,CUST0075,Running Shoes,Fashion,Patna,Bihar,4,3500,0,14000.0,4800,9200.0,UPI
+ORD00413,2025-05-04,CUST0065,Study Table,Furniture,Ahmedabad,Gujarat,2,6500,5,12350.0,5600,6750.0,Credit Card
+ORD00414,2025-11-03,CUST0123,Study Table,Furniture,Jaipur,Rajasthan,1,6500,10,5850.0,2800,3050.0,Net Banking
+ORD00415,2025-10-06,CUST0010,Study Table,Furniture,Hyderabad,Telangana,5,6500,10,29250.0,14000,15250.0,Debit Card
+ORD00416,2025-05-08,CUST0091,Running Shoes,Fashion,Chennai,Tamil Nadu,1,3500,0,3500.0,1200,2300.0,Credit Card
+ORD00417,2025-06-19,CUST0111,Water Bottle,Home & Kitchen,Patna,Bihar,5,600,10,2700.0,750,1950.0,UPI
+ORD00418,2025-09-19,CUST0133,Laptop,Electronics,Delhi,Delhi,3,65000,0,195000.0,126000,69000.0,Net Banking
+ORD00419,2025-07-11,CUST0101,Water Bottle,Home & Kitchen,Chennai,Tamil Nadu,2,600,10,1080.0,300,780.0,Cash on Delivery
+ORD00420,2025-01-13,CUST0124,Water Bottle,Home & Kitchen,Hyderabad,Telangana,2,600,5,1140.0,300,840.0,UPI
+ORD00421,2025-03-14,CUST0090,Mouse,Accessories,Jaipur,Rajasthan,1,900,0,900.0,250,650.0,Debit Card
+ORD00422,2025-09-05,CUST0090,Office Chair,Furniture,Ahmedabad,Gujarat,2,7500,15,12750.0,7000,5750.0,Cash on Delivery
+ORD00423,2025-02-04,CUST0077,Smartphone,Electronics,Ahmedabad,Gujarat,4,28000,5,106400.0,48000,58400.0,UPI
+ORD00424,2025-12-13,CUST0043,Smartphone,Electronics,Patna,Bihar,3,28000,0,84000.0,36000,48000.0,Credit Card
+ORD00425,2025-06-19,CUST0144,Running Shoes,Fashion,Mumbai,Maharashtra,5,3500,0,17500.0,6000,11500.0,Cash on Delivery
+ORD00426,2025-04-06,CUST0111,Backpack,Fashion,Bengaluru,Karnataka,4,1800,0,7200.0,2000,5200.0,Cash on Delivery
+ORD00427,2025-10-31,CUST0110,Laptop,Electronics,Chennai,Tamil Nadu,2,65000,10,117000.0,84000,33000.0,Cash on Delivery
+ORD00428,2025-12-27,CUST0017,Laptop,Electronics,Bengaluru,Karnataka,2,65000,5,123500.0,84000,39500.0,Net Banking
+ORD00429,2025-06-16,CUST0051,Smartphone,Electronics,Hyderabad,Telangana,2,28000,5,53200.0,24000,29200.0,Cash on Delivery
+ORD00430,2025-11-24,CUST0081,Smartphone,Electronics,Kolkata,West Bengal,4,28000,15,95200.0,48000,47200.0,Net Banking
+ORD00431,2025-02-28,CUST0090,Study Table,Furniture,Chennai,Tamil Nadu,4,6500,15,22100.0,11200,10900.0,Debit Card
+ORD00432,2025-11-11,CUST0022,Backpack,Fashion,Chennai,Tamil Nadu,2,1800,5,3420.0,1000,2420.0,Credit Card
+ORD00433,2025-03-01,CUST0047,Office Chair,Furniture,Delhi,Delhi,2,7500,5,14250.0,7000,7250.0,Debit Card
+ORD00434,2025-11-02,CUST0036,Headphones,Electronics,Hyderabad,Telangana,4,2500,10,9000.0,2800,6200.0,Net Banking
+ORD00435,2025-11-22,CUST0138,Study Table,Furniture,Jaipur,Rajasthan,2,6500,10,11700.0,5600,6100.0,Credit Card
+ORD00436,2025-03-13,CUST0048,Running Shoes,Fashion,Mumbai,Maharashtra,4,3500,5,13300.0,4800,8500.0,Debit Card
+ORD00437,2025-01-05,CUST0125,Backpack,Fashion,Chennai,Tamil Nadu,1,1800,5,1710.0,500,1210.0,Credit Card
+ORD00438,2025-12-01,CUST0127,Keyboard,Accessories,Jaipur,Rajasthan,5,1800,15,7650.0,2500,5150.0,Cash on Delivery
+ORD00439,2025-03-27,CUST0022,Backpack,Fashion,Jaipur,Rajasthan,4,1800,10,6480.0,2000,4480.0,Net Banking
+ORD00440,2025-05-21,CUST0058,Laptop,Electronics,Bengaluru,Karnataka,3,65000,0,195000.0,126000,69000.0,Net Banking
+ORD00441,2025-09-11,CUST0141,Mouse,Accessories,Mumbai,Maharashtra,4,900,15,3060.0,1000,2060.0,Net Banking
+ORD00442,2025-10-06,CUST0094,Smartphone,Electronics,Chennai,Tamil Nadu,1,28000,5,26600.0,12000,14600.0,Net Banking
+ORD00443,2025-08-06,CUST0027,Laptop,Electronics,Ahmedabad,Gujarat,5,65000,0,325000.0,210000,115000.0,Credit Card
+ORD00444,2025-06-28,CUST0023,Mouse,Accessories,Patna,Bihar,4,900,5,3420.0,1000,2420.0,Cash on Delivery
+ORD00445,2025-12-19,CUST0090,Smartphone,Electronics,Bengaluru,Karnataka,2,28000,15,47600.0,24000,23600.0,Net Banking
+ORD00446,2025-04-16,CUST0053,Study Table,Furniture,Mumbai,Maharashtra,5,6500,0,32500.0,14000,18500.0,UPI
+ORD00447,2025-11-02,CUST0138,Water Bottle,Home & Kitchen,Lucknow,Uttar Pradesh,5,600,5,2850.0,750,2100.0,Credit Card
+ORD00448,2025-05-17,CUST0132,Office Chair,Furniture,Kolkata,West Bengal,3,7500,15,19125.0,10500,8625.0,UPI
+ORD00449,2025-12-02,CUST0033,Headphones,Electronics,Jaipur,Rajasthan,1,2500,5,2375.0,700,1675.0,Credit Card
+ORD00450,2025-12-13,CUST0101,Keyboard,Accessories,Mumbai,Maharashtra,3,1800,0,5400.0,1500,3900.0,Cash on Delivery
+ORD00451,2025-07-12,CUST0116,Headphones,Electronics,Chennai,Tamil Nadu,3,2500,10,6750.0,2100,4650.0,UPI
+ORD00452,2025-12-22,CUST0095,Smartphone,Electronics,Jaipur,Rajasthan,5,28000,5,133000.0,60000,73000.0,Cash on Delivery
+ORD00453,2025-02-17,CUST0118,Backpack,Fashion,Lucknow,Uttar Pradesh,5,1800,0,9000.0,2500,6500.0,Debit Card
+ORD00454,2025-08-08,CUST0055,Smartphone,Electronics,Hyderabad,Telangana,4,28000,0,112000.0,48000,64000.0,Cash on Delivery
+ORD00455,2025-10-08,CUST0148,Mouse,Accessories,Lucknow,Uttar Pradesh,3,900,5,2565.0,750,1815.0,Credit Card
+ORD00456,2025-01-24,CUST0026,Water Bottle,Home & Kitchen,Ahmedabad,Gujarat,3,600,0,1800.0,450,1350.0,Cash on Delivery
+ORD00457,2025-08-22,CUST0001,Laptop,Electronics,Delhi,Delhi,2,65000,10,117000.0,84000,33000.0,Cash on Delivery
+ORD00458,2025-05-21,CUST0024,Keyboard,Accessories,Mumbai,Maharashtra,3,1800,0,5400.0,1500,3900.0,Debit Card
+ORD00459,2025-01-27,CUST0102,Mouse,Accessories,Delhi,Delhi,3,900,0,2700.0,750,1950.0,Debit Card
+ORD00460,2025-01-01,CUST0055,Keyboard,Accessories,Jaipur,Rajasthan,1,1800,0,1800.0,500,1300.0,Cash on Delivery
+ORD00461,2025-09-23,CUST0114,Smartphone,Electronics,Mumbai,Maharashtra,5,28000,0,140000.0,60000,80000.0,UPI
+ORD00462,2025-12-22,CUST0034,Laptop,Electronics,Lucknow,Uttar Pradesh,1,65000,10,58500.0,42000,16500.0,Cash on Delivery
+ORD00463,2025-02-22,CUST0027,Smartphone,Electronics,Bengaluru,Karnataka,4,28000,0,112000.0,48000,64000.0,Debit Card
+ORD00464,2025-03-10,CUST0037,Office Chair,Furniture,Kolkata,West Bengal,2,7500,10,13500.0,7000,6500.0,UPI
+ORD00465,2025-11-29,CUST0043,Running Shoes,Fashion,Chennai,Tamil Nadu,1,3500,15,2975.0,1200,1775.0,Cash on Delivery
+ORD00466,2025-11-12,CUST0114,Office Chair,Furniture,Bengaluru,Karnataka,2,7500,10,13500.0,7000,6500.0,Credit Card
+ORD00467,2025-10-29,CUST0099,Smartphone,Electronics,Delhi,Delhi,2,28000,0,56000.0,24000,32000.0,Debit Card
+ORD00468,2025-05-22,CUST0022,Study Table,Furniture,Lucknow,Uttar Pradesh,2,6500,0,13000.0,5600,7400.0,Credit Card
+ORD00469,2025-05-26,CUST0007,Running Shoes,Fashion,Chennai,Tamil Nadu,5,3500,15,14875.0,6000,8875.0,Debit Card
+ORD00470,2025-04-07,CUST0101,Keyboard,Accessories,Hyderabad,Telangana,5,1800,15,7650.0,2500,5150.0,Debit Card
+ORD00471,2025-02-27,CUST0062,Laptop,Electronics,Bengaluru,Karnataka,4,65000,10,234000.0,168000,66000.0,Cash on Delivery
+ORD00472,2025-07-04,CUST0082,Water Bottle,Home & Kitchen,Delhi,Delhi,5,600,0,3000.0,750,2250.0,Credit Card
+ORD00473,2025-10-07,CUST0045,Study Table,Furniture,Chennai,Tamil Nadu,4,6500,5,24700.0,11200,13500.0,Cash on Delivery
+ORD00474,2025-01-08,CUST0068,Smartphone,Electronics,Patna,Bihar,5,28000,0,140000.0,60000,80000.0,Credit Card
+ORD00475,2025-05-27,CUST0129,Laptop,Electronics,Patna,Bihar,4,65000,15,221000.0,168000,53000.0,Cash on Delivery
+ORD00476,2025-10-03,CUST0040,Study Table,Furniture,Jaipur,Rajasthan,1,6500,15,5525.0,2800,2725.0,Debit Card
+ORD00477,2025-04-15,CUST0040,Smartphone,Electronics,Kolkata,West Bengal,1,28000,15,23800.0,12000,11800.0,Net Banking
+ORD00478,2025-06-08,CUST0112,Office Chair,Furniture,Jaipur,Rajasthan,5,7500,0,37500.0,17500,20000.0,Credit Card
+ORD00479,2025-03-01,CUST0117,Laptop,Electronics,Bengaluru,Karnataka,1,65000,10,58500.0,42000,16500.0,Net Banking
+ORD00480,2025-03-03,CUST0004,Water Bottle,Home & Kitchen,Patna,Bihar,3,600,0,1800.0,450,1350.0,Credit Card
+ORD00481,2025-09-25,CUST0133,Laptop,Electronics,Mumbai,Maharashtra,4,65000,5,247000.0,168000,79000.0,Debit Card
+ORD00482,2025-03-02,CUST0008,Headphones,Electronics,Lucknow,Uttar Pradesh,2,2500,5,4750.0,1400,3350.0,Debit Card
+ORD00483,2025-05-15,CUST0148,Study Table,Furniture,Kolkata,West Bengal,5,6500,0,32500.0,14000,18500.0,UPI
+ORD00484,2025-01-29,CUST0128,Backpack,Fashion,Ahmedabad,Gujarat,5,1800,5,8550.0,2500,6050.0,Net Banking
+ORD00485,2025-02-22,CUST0147,Headphones,Electronics,Lucknow,Uttar Pradesh,2,2500,5,4750.0,1400,3350.0,UPI
+ORD00486,2025-01-07,CUST0063,Keyboard,Accessories,Hyderabad,Telangana,1,1800,0,1800.0,500,1300.0,UPI
+ORD00487,2025-04-02,CUST0010,Backpack,Fashion,Lucknow,Uttar Pradesh,4,1800,0,7200.0,2000,5200.0,Net Banking
+ORD00488,2025-08-02,CUST0082,Study Table,Furniture,Bengaluru,Karnataka,3,6500,0,19500.0,8400,11100.0,Debit Card
+ORD00489,2025-09-15,CUST0014,Smartphone,Electronics,Chennai,Tamil Nadu,3,28000,0,84000.0,36000,48000.0,Credit Card
+ORD00490,2025-02-05,CUST0120,Keyboard,Accessories,Hyderabad,Telangana,1,1800,10,1620.0,500,1120.0,Debit Card
+ORD00491,2025-08-22,CUST0003,Mouse,Accessories,Lucknow,Uttar Pradesh,1,900,15,765.0,250,515.0,Debit Card
+ORD00492,2025-11-15,CUST0063,Keyboard,Accessories,Kolkata,West Bengal,5,1800,5,8550.0,2500,6050.0,Cash on Delivery
+ORD00493,2025-10-07,CUST0063,Office Chair,Furniture,Chennai,Tamil Nadu,4,7500,0,30000.0,14000,16000.0,Credit Card
+ORD00494,2025-10-05,CUST0089,Laptop,Electronics,Jaipur,Rajasthan,1,65000,0,65000.0,42000,23000.0,UPI
+ORD00495,2025-02-23,CUST0053,Office Chair,Furniture,Patna,Bihar,4,7500,5,28500.0,14000,14500.0,Net Banking
+ORD00496,2025-03-14,CUST0072,Keyboard,Accessories,Jaipur,Rajasthan,4,1800,0,7200.0,2000,5200.0,UPI
+ORD00497,2025-12-25,CUST0096,Laptop,Electronics,Bengaluru,Karnataka,5,65000,10,292500.0,210000,82500.0,Cash on Delivery
+ORD00498,2025-03-10,CUST0101,Smartphone,Electronics,Chennai,Tamil Nadu,1,28000,15,23800.0,12000,11800.0,UPI
+ORD00499,2025-12-06,CUST0034,Water Bottle,Home & Kitchen,Chennai,Tamil Nadu,1,600,10,540.0,150,390.0,Credit Card
+ORD00500,2025-12-25,CUST0084,Mouse,Accessories,Kolkata,West Bengal,3,900,10,2430.0,750,1680.0,Debit Card
